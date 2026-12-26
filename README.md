@@ -23,3 +23,7 @@ These are the feature branches merged into this fork:
 - Human should make git commits.
 - Human in the loop.
 - Installation should be simple.
+
+# Architecture & Development
+
+For an overview of the codebase architecture, control flows, and extension points, see [dev-map.md](dev-map.md).
