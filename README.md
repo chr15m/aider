@@ -16,6 +16,7 @@ These are the feature branches merged into this fork:
 - [`summarize-command`](https://github.com/Aider-AI/aider/pull/4777) - adds a `/summarize` command to create a technical summary of the chat.
 - [`restore-session-command`](https://github.com/Aider-AI/aider/pull/4782) - adds `/list-sessions`, `/restore-session` to to manage history, and saves `/run` output.
 - [`add-readonly-no-git-feature`](https://github.com/Aider-AI/aider/pull/4830) - allows adding files outside the repo if `git_commits` is false.
+- [`no-hardcoded-models`](https://github.com/Aider-AI/aider/pull/6178) - dynamic model capability discovery and caching for OpenRouter, Ollama, and OpenAI endpoints.
 
 # Opinionated fork opinions
 
